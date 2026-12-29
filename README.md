@@ -1,20 +1,21 @@
 # Hi, I'm Pedro! 👋
 
-### Aspiring AI & Machine Learning Engineer
+### Aspiring Data Scientist | AI & Machine Learning Enthusiast
 
-I'm a student passionate about Mathematics, Programming, Data Science and Artificial Intelligence.
+I'm passionate about Mathematics, Programming, Data Science and Artificial Intelligence.
 
-My main goal is to understand how intelligent systems learn, adapt and make decisions, combining mathematical concepts with computational solutions.
+I enjoy exploring how data can reveal patterns, solve real-world problems and enable intelligent systems to learn and make decisions.
 
 ### 🎯 Areas of Interest
+- Data Science & Statistical Analysis
 - Machine Learning & Deep Learning
 - Reinforcement Learning
-- Data Science
 - Mathematical Modeling
 - Intelligent Decision-Making Systems
 
 ### 💻 Technologies & Tools
 
+**Currently learning:**
 - Python
 - NumPy
 - Pandas
@@ -22,16 +23,14 @@ My main goal is to understand how intelligent systems learn, adapt and make deci
 - Git & GitHub
 
 ### 🚀 Current Focus
-
-- Improving my Python programming skills.
-- Strengthening my foundations in Mathematics and Statistics.
-- Developing practical Data Science and Machine Learning projects.
-- Exploring intelligent agents and reinforcement learning.
+- Strengthening my Python programming skills.
+- Developing foundations in Statistics and Linear Algebra.
+- Exploring data analysis and predictive modeling.
+- Building practical Machine Learning projects.
 
 ### 📌 Featured Projects
-
 Coming soon!
 
 ---
 
-*Always learning, building and exploring new ideas.*
+*Learning, experimenting and building intelligent solutions.*
