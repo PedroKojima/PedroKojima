@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Pedro! 👋
 
-<!--
-**PedroKojima/PedroKojima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI & Machine Learning Engineer
 
-Here are some ideas to get you started:
+I'm a student passionate about Mathematics, Programming, Data Science and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main goal is to understand how intelligent systems learn, adapt and make decisions, combining mathematical concepts with computational solutions.
+
+### 🎯 Areas of Interest
+- Machine Learning & Deep Learning
+- Reinforcement Learning
+- Data Science
+- Mathematical Modeling
+- Intelligent Decision-Making Systems
+
+### 💻 Technologies & Tools
+
+- Python
+- NumPy
+- Pandas
+- Scikit-learn
+- Git & GitHub
+
+### 🚀 Current Focus
+
+- Improving my Python programming skills.
+- Strengthening my foundations in Mathematics and Statistics.
+- Developing practical Data Science and Machine Learning projects.
+- Exploring intelligent agents and reinforcement learning.
+
+### 📌 Featured Projects
+
+Coming soon!
+
+---
+
+*Always learning, building and exploring new ideas.*
