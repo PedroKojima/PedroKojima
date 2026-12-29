@@ -21,6 +21,8 @@ I enjoy exploring how data can reveal patterns, solve real-world problems and en
 - Pandas
 - Scikit-learn
 - Git & GitHub
+- SQL
+- Power BI
 
 ### 🚀 Current Focus
 - Strengthening my Python programming skills.
